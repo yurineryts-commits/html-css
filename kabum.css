@@ -1,6 +1,6 @@
 ul{
-padding: 0;
-background: crimson;
+
+
 list-style: none
 
 
@@ -8,10 +8,36 @@ list-style: none
 }
 
 
-li{
 
-text-align: justify;
-padding: 2px;
 
+header{
+
+	margin: 0px;
+	padding: 25px 50px;
+	background: crimson;
+	height: 200px;
+	display:flex;
+
+
+}
+
+
+#logo{
+
+		size: 20px 40px;
+
+
+}
+
+#nomeSite{
+
+	display: block;
+
+}
+
+#menu{
+
+
+	display: inline-block;
 
 }

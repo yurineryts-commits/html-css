@@ -1,16 +1,66 @@
-nav{
-    display: flex;
+body {
+  background: rgb(194, 194, 255);
+  margin: 0px;
+}
+
+nav {
+  display: flex;
+  background: rgb(76, 76, 236);
+  border-bottom: 2px solid white;
+}
+
+nav ol {
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  border-left: 2px solid white;
+}
+
+a{
+    text-decoration: none;
+    color: white;
     
-    
+
+}
+#logo {
+  /* border: 5px solid red; */
+  display: flex;
+  align-items: flex-end;
+}
+
+#formulario{
+
+  background: white;
+  width: 500px;
+  height: 500px;
+  border-radius: 5px;
+  margin-top: 90px;
+  
+
+}
+
+#titulo_formulario{
+
+  text-align: center;
+
 }
 
 
+button{
 
-nav ol{
+  background: rgb(117, 117, 184);
+  color: white;
+  border-radius: 5px;
+  padding: 20px;
+  
 
-background: rgb(76, 76, 236);
-padding: 20px;
-display: flex;
+}
+
+input #email{
+
+  border: none;
+  border-radius: 5px;
 
 
 }

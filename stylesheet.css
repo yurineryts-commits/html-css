@@ -17,11 +17,9 @@ nav ol {
   border-left: 2px solid white;
 }
 
-a{
-    text-decoration: none;
-    color: white;
-    
-
+a {
+  text-decoration: none;
+  color: white;
 }
 #logo {
   /* border: 5px solid red; */
@@ -29,38 +27,38 @@ a{
   align-items: flex-end;
 }
 
-#formulario{
-
+#formulario {
   background: white;
   width: 500px;
   height: 500px;
   border-radius: 5px;
   margin-top: 90px;
-  
-
+  display: flex;
 }
 
-#titulo_formulario{
-
+#titulo_formulario {
   text-align: center;
-
+  padding: 5px;
 }
 
-
-button{
-
+button {
   background: rgb(117, 117, 184);
   color: white;
   border-radius: 5px;
   padding: 20px;
-  
-
+  border: none;
 }
 
-input #email{
-
-  border: none;
+#formulario input {
+  background: #a4abc9;
   border-radius: 5px;
+  border: none;
+  padding: 10px;
+}
 
-
+#formulario textarea {
+  background #a4abc9;
+  border-radius: 5px;
+  width: 500px;
+  border: none;
 }

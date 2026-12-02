@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relembrando HTML&CSS</title>
+    <link rel="stylesheet" href="kabum.css">
+</head>
+<body>
+
+    <header>
+
+            <img id="logo" src="https://media.istockphoto.com/id/468100221/pt/vetorial/parafuso-largo-de-%C3%ADcones-emotivos.jpg?s=612x612&w=0&k=20&c=-ICyaKLj91HsE69ZshSLoWgQ1nPw-4NcomK9wAKcSow=" alt="Imagem muito loka">
+
+            <h1 id="nomeSite">SITE MUITO LOKO</h1>
+
+
+
+
+    </header>
+    <nav>
+    <ol id="menu">
+        <li><a href="https://www.kabum.com.br/ofertas/blackfriday">Black friday</a> </li>
+        <li>Gta VI</li>
+        <li> Mundo Gamer</li>
+        <li>PC gamer</li>
+        <li>Hardware</li>
+        <li>Vendas</li>
+
+    </ol>
+    </nav>
+    
+</body>
+</html>

@@ -1,0 +1,46 @@
+ol{
+
+
+list-style: none;
+display: flex;
+padding: 20px;
+background: grey;
+
+
+}
+
+
+
+
+header{
+
+	margin: 0px;
+	padding: 25px 50px;
+	background: crimson;
+	height: 200px;
+	display:flex;
+
+
+}
+
+
+#logo{
+
+		size: 20px 40px;
+
+
+}
+
+#nomeSite{
+
+	display: block;
+
+}
+
+#menu li{
+
+	padding: 0px 50px;
+	display: flex;
+	float: right ;
+
+}

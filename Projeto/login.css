@@ -91,6 +91,17 @@ a{
 
 }
 
+#cadastro button{
+
+	margin: 10px 0px;
+	border-radius: 5px;
+	border: none;
+	padding: 10px;
+	background: #0f62d6;
+	color: white;
+	width: 250px;
+
+}
 
 #login button:hover{
 
@@ -98,6 +109,69 @@ a{
 	color: white;
 	
 	
+
+}
+
+#cadastroBox{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-top: 100px;
+
+
+
+}
+
+
+
+
+
+
+#cadastro{
+
+	display: flex;
+	flex-direction: column;
+	width: 400px;
+	background: #0f62d6;
+	padding: 20px;
+	border-radius: 10px;
+}
+
+
+#cadastro input{
+
+	margin-bottom: 40px;
+	padding: 5px;
+	border-radius: 10px;
+	border: none;
+
+
+}
+
+
+#cadastro select{
+
+	margin-bottom: 40px;
+
+
+}
+
+#cadastro button{
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 10px 0px;
+	border-radius: 5px;
+	border: none;
+	padding: 10px;
+	background:  white;
+	color: #0f62d6;
+	width: 250px;
+	
+
 
 }
 

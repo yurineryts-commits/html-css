@@ -10,11 +10,12 @@
     
     <div id="cadastroBox">
     <form id="cadastro">
-            
+            <h2>CADASTRO</h2>
             <label> Nome</label>
             <input type="text" name="nome" id="nome">
-            <label> Alergias </label>
-            <input type="text" name="alergia" id="alergia">
+              <label> CPF </label>
+            <input type="text" name="cpf" id="cpf" minlength="14" maxlength="14">
+                   
             <label> Sexo </label>
              <select id="Sexo">
                     <option>Escolha seu sexo</option>
@@ -26,11 +27,58 @@
 
             <label> Nascimento </label>
             <input type="date" name="dataNascimento" id="dataNascimento">
-             <label> CPF </label>
-            <input type="text" name="cpf" id="cpf" minlength="14" maxlength="14">
+
+            <label> Alergias </label>
+
+           
+                <fieldset>    
+                    <div id="checkboxOpcaos">
+                        <input type="checkbox" name="alergiaPenicilina" id="alergiaPenicilina">
+                        <label> Penicilina </label>
+
+                    </div> 
+
+                    <div>
+                        <input type="checkbox" name="alergiaDipirona" id="alergiaDipirona">
+                        <label> Dipirona </label>
+
+                    </div>     
+
+                      <div>
+                        <input type="checkbox" name="alergiaAmendoim" id= "alergiaAmendoim">
+                        <label> Amendoim </label>
+
+                    </div>      
+
+                       <div>
+                        <input type="checkbox" name="alergiaPoeiraDomestica" id="alergiaPoeiraDomestica">
+                        <label> Poeira Domestica </label>
+
+                    </div>
+
+
+                     <div>
+                        <input type="checkbox" name="alergiaLatex" id="alergiaLatex">
+                        <label> Latex </label>
+
+                    </div> 
+
+                    <div>
+                        
+                        <input type="checkbox" name="Outras" id="alergiaOutras"> 
+                         <label> Outra: </label>
+                        <input type="text" name="nomeOutraAlergia" id="nomeOutraAlergia" placeholder="Nome da Alergia">
+
+                    </div>  
+
+                 </fieldset>
+
+
+            <div id="botaoCadastro">
+
             <button type="submit">Cadastrar</button>
 
-
+            </div>
     </form>
     
     </div>
